@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en"> <!-- Specifies the language. -->
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+	
+    <title>Barista UOG0423057</title>
+    <link rel="stylesheet" href="style.css">
+	
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const images = document.querySelectorAll('.popup-images img');
+            let currentImageIndex = 0;
+
+            function showNextImage() {
+                images.forEach(img => img.style.display = 'none');
+                images[currentImageIndex].style.display = 'block';
+                currentImageIndex = (currentImageIndex + 1) % images.length;
+                setTimeout(showNextImage, 2000);
+            }
+
+            showNextImage();
+        });
+    </script>
+	
+	
+</head>
+
+<body>
+    <!-- HEADER -->
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <img src="logo-3.png" alt="Barista Logo">
+            </div>
+            <nav>
+                <b><ul class="menu">
+                    <li><a href="#" style="color: #f05a28;">Home</a></li>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Locations</a></li>
+                    <li><a href="#">Franchise</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Shop</a></li>
+                </ul></b>
+            </nav>
+        </div>
+    </div>
+	
+	
+    <!--SLIDING IMAGES-->
+    <div class="content">
+        <div class="text-overlay">
+            <p>The Largest and<br>
+            the Most Preferred<br>
+            Café Chain in Sri Lanka,<br>
+            Brewing Happiness<br>
+            Across the Island</p>
+        </div>
+        <div class="popup-images">
+            <img src="1-3-2.png" alt="Image 1" class="active">
+            <img src="2-2.png" alt="Image 2">
+            <img src="3-2.png" alt="Image 3">
+            <img src="4-2.png" alt="Image 4">
+            <img src="5-2.png" alt="Image 5">
+        </div>
+    </div>
+    
+    <br><br><br><br>
+	
+    <!--IMAGE GRID-->
+    <div class="image-container">
+        <img src="website-pic-location-5.png" alt="Barista Location">
+        <div class="overlay">
+            <div class="text-over">
+                <h1>Know us better</h1><br>
+                <p>Welcome to Barista, Sri Lanka’s largest<br>
+                cafe chain, where excellent coffee and<br>
+                exceptional customer service have<br>
+                been our pillars of success for the past<br>
+                23 years. With more than 35 outlets<br>
+                scattered island wide, we have become<br>
+                synonymous with quality and a go-to<br>
+                destination for coffee enthusiasts<br>
+                across the island.</p>
+            </div>
+            <div class="image-grid">
+			
+                <div class="img1">
+                    <img src="Layer-3-169x300.png" alt="Location-Overlay 1">
+				</div>
+                    <div class="text_One">
+						<h2>Island Wide Outlet<br>Coverage</h2>
+                        <p>
+                        We’ve got you covered with many<br>
+                        outlets scattered island-wide,<br>
+                        guaranteeing that you will always<br>
+                        find us nearby whenever you’re<br>
+                        craving a perfect cup of coffee.
+						</p>
+                    </div>
+                
+                <div class="img2">
+                    <img src="barista-1-1.png" alt="Overlay 2">
+				</div>
+                    <div class="text_Two">
+                        <h2>Professional Baristas</h2>
+						<p>We have highly skilled, VTA, and<br>
+                        NVQ-certified professional<br>
+                        baristas, ensuring that every visit<br>
+                        to Barista is not just about the<br>
+                        coffee but also about the unique<br>
+                        connection and delight that<br>
+                        comes with it.
+						</p>
+                    </div>
+                
+                <div class="img3">
+                    <img src="tea2.png" alt="Coffee-Overlay 3">
+				</div>
+                    <div class="text_Three">
+						<h2>Barista Branded<br>Customer Service</h2>
+                        <p>
+                        Our commitment is to deliver<br>
+                        exceptional customer service<br>
+                        and a coffee experience that<br>
+                        stands out from the rest. We<br>
+                        strive to create a memorable<br>
+                        experience with every sip.
+						</p>
+                    </div>
+        
+				
+                <div class="img4">
+                    <img src="technology-1.png" alt="Overlay 4">
+				</div>
+                    <div class="text_Four">
+						<h2>Adapting to New Trends<br>and Technology</h2>
+                        <p>
+                        We have implemented innovative<br>
+                        technologies, including the<br>
+                        Mobile app, E-shop, Coffee Drive-<br>
+                        thru, and store within stores to<br>
+                        ensure a smooth and convenient<br>
+                        experience for our customers.
+						</p>
+                   </div>
+			</div>
+		</div>		
+    </div>
+    
+    <br><br>
+	
+ <!--LOCATIONS-->
+    <section class="locations-section">
+        <h1>Locations</h1>
+        <p>Get directions and details on the Barista outlets<br> nearest to you!</p>
+        <div class="container2">
+            <div class="column">
+                <div class="location">Colombo (22)</div>
+                <div class="location">Gampaha (04)</div>
+                <div class="location">Kalutara (02)</div>
+            </div>
+            <div class="column">
+                <div class="location">Matara (01)</div>
+                <div class="location">Kandy (01)</div>
+                <div class="location">Kurunagela (01)</div>
+                <div class="location">Matale (02)</div>
+            </div>
+            <div class="column">
+                <div class="location">Badulla (01)</div>
+                <div class="location">Galle (01)</div>
+            </div>
+        </div>
+        <button class="view-all-button">View all outlets</button>
+    </section>
+
+    <div class="map">
+        <img src="maap__barista-removebg-1024x989.png" alt="Location">
+    </div>
+		
+	<br><br><br><br>
+	
+	<!-- <!--CROWN BEARERS-->
+	<div class="Crown">
+		<img src="Crown-logo-1-3-400x600-1.gif" alt="GIF" > 
+	</div>
+	<div class="Crown_Bearer">
+			<p style="font-size: 22px">More than<br></p>
+			<h2>85000<h2>
+			<h3>Crown Bearers</h3></p><br><br>
+			<p style="font-size: 18px ">Barista provides an exceptional loyalty program catered to<br>
+			coffee enthusiasts, offering fantastic perks including<br>
+			generous loyalty points, exclusive promotions, and special<br>
+			discounts. With Barista, you can earn an extensive number<br>
+			of points for every 100 rupees spent, unlocking incredible<br>
+			deals and maximizing the value of your loyalty points.<br>
+			Additionally, you have the flexibility to burn your points at<br>
+			any of our outlets across the island.</p>
+	</div>
+	<button class="register_now">Register Now</button>
+	
+	<br><br><br>
+	<br><br><br>
+	<br><br><br>
+	<br><br><br>
+	
+	<!--BIRTHDAY OFFERS-->
+	<button class="Website-button">
+        <img src="Website.png" alt="Button Image">
+    </button>
+	
+	<br><br><br>
+	<br><br><br>
+	
+	<!-- NEWS -->
+	 <section class="section2">
+		<h2>Latest News</h2>
+		<h5>Brewing In Barista</h5>
+		
+        <div class="segment1">
+            <div class="image-container1">
+                <img src="website-pic-location-5.png" alt="Horton Place">
+            </div>
+            <div class="text-container1"><br>
+                <h3>Brewing Happiness now in Horton Place!</h3><br>
+                <p>We’re thrilled to announce the opening of our newest outlet in Horton Place, Sri Lanka. We’re incredibly grateful for the overwhelming support and ...</p>
+                <button class="date-button">08 June 2024</button>
+            </div>
+        </div>
+        <div class="segment2">
+            <div class="image-container2">
+                <img src="Website-blog-4-770x570.png" alt="Eco-friendly Cup">
+            </div>
+            <div class="text-container2"><br>
+                <h3>A stain on the cup is better than a stain on the environment</h3><br>
+                <p>By embracing our sugarcane coffee cups and reducing waste, we accept the occasional stain on our coffee lids as a small price to pay for a cleaner planet. Each ...</p>
+                <button class="date-button">08 June 2024</button>
+            </div><br>
+			<button class="readMore">Read More</button>
+        </div>
+        <div class="segment3">
+            <div class="image-container3">
+                <img src="Website-blog-3-770x570.png" alt="Ja-Ela">
+            </div>
+            <div class="text-container3"><br>
+                <h3>Brewing Happiness now in Ja-Ela!</h3><br>
+                <p>We’re thrilled to announce the opening of our newest outlet in Ja-Ela, Sri Lanka. We’re incredibly grateful for the overwhelming support and love ...</p>
+                <button class="date-button">22 May 2024</button>
+            </div>
+        </div>
+	</section>
+	
+	<br><br><br><br><br><br><br><br><br> 
+	
+	<!--FOOTER-->
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-column">
+            <img src="logo-3.png" alt="Barista Logo">
+            <br><br>
+			<br><p style="font-size: 18px ">The Largest and the most preferred<br> café chain in Sri Lanka, brewing the<br> finest coffee island wide</p>
+        </div>
+        <div class="footer-column">
+            <h3>Explore</h3><br>
+            <br><ul>
+                <li><a href="#" style="color: #f05a28;"> >&nbsp Home</a></li>
+                <li><a href="#">>&nbsp Our Story</a></li>
+                <li><a href="#">> &nbsp Shop</a></li>
+                <li><a href="#">> &nbsp Locations</a></li>
+            </ul>
+		</div>
+		<div class="footer-column2">
+			<ul>
+                <li><a href="#">> &nbsp Franchise</a></li>
+                <li><a href="#">> &nbsp Careers</a></li>
+                <li><a href="#">> &nbsp News & events</a></li>
+                <li><a href="#">> &nbsp Contact us</a></li>
+            </ul>
+        </div>
+        <div class="footer-column">
+            <h3>Connect with us</h3><br>
+            <address>
+                <br>Barista Coffee Lanka Pvt Ltd,<br>
+                No 151/5, Kirula Road,<br>
+                Colombo 05<br>
+                <a href="mailto:info@barista.lk">info@barista.lk</a><br>
+                Tel: +94 11 255 2180<br>
+                &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp+94 11 255 2181<br>
+				&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp+94 11 255 2182
+            </address>
+            <div class="social-media">
+                <a href="#"><img src="default_facebook.png" alt="Facebook"></a>
+                <a href="#"><img src="default_youtube.png" alt="YouTube"></a>
+                <a href="#"><img src="default_linkedin.png" alt="LinkedIn"></a>
+                <a href="#"><img src="default_instagram.png" alt="Instagram"></a>
+                <a href="#"><img src="default_tiktok.png" alt="TikTok"></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p><center>© powered by Ribelz</center></p>
+        <button id="scroll-to-top">TOP</button>
+    </div>
+</footer>
+	
+</body>
+</html>
